@@ -8,8 +8,6 @@ End-to-end data warehouse project (DL3004 DWBI): an **ELT pipeline** in PostgreS
 
 ## Dashboard
 
-> Replace each placeholder with your screenshot. Save the images in `docs/screenshots/` using the file names below.
-
 ### Page 1 - Executive Overview
 KPIs (total requests, closure rate, avg resolution, distinct ZIPs) and the monthly trend.
 
@@ -114,9 +112,6 @@ pip install psycopg2-binary reportlab
 6. Reports: `py make_reports.py` and `py make_phase3_reports.py`
 7. Open Power BI and connect to PostgreSQL (`localhost`, database `nyc311`); see `POWERBI_GUIDE.md`
 
-## Key results
-
-> Update these numbers from your own output after the final run.
 
 | Metric | Value |
 |---|---|
@@ -133,16 +128,4 @@ pip install psycopg2-binary reportlab
 - Known data-quality findings: some rows have an unknown borough and `dim_complaint_type` holds fewer than 100 members.
 - Dates before 2010 or in the future are removed; closed dates that are invalid or more than 5 years after creation are set to NULL.
 
-## Deliverables checklist
 
-- [x] PostgreSQL scripts (staging, DW, dimensions, fact)
-- [x] ETL/ELT scripts (SQL + Python)
-- [x] Data Cleaning Report (PDF) and Data Quality Report (PDF)
-- [x] Analytical and OLAP SQL, reporting views
-- [x] Indexing Report (PDF)
-- [x] Power BI dashboard (PBIX) and screenshots
-- [x] Business Insights Report (PDF)
-
-## Author
-
-_Your name_ - _your university / course_
